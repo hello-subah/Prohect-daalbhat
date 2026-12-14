@@ -1,0 +1,2 @@
+Daal-Bhat is a desktop application made with Java and Swing in Eclipse for booking restaurant tables and ordering food. Customers log in with their name and phone number, book a free table, view the menu with prices, order food and check their bill. They can also cancel an order or a booking.
+The restaurant management side is used to add table numbers, add food items and prices, view bookings and orders, and free a table when the customer is done.
